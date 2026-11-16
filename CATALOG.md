@@ -1,5 +1,7 @@
 # Catalog
 
+English | [日本語](CATALOG.ja.md)
+
 ## Base configurations
 
 | Name | Path | Covers |

@@ -1,5 +1,7 @@
 # lint-configs
 
+English | [日本語](README.ja.md)
+
 Shared lint configurations and custom rules, consumed across repositories at a pinned commit.
 
 This repository is the canonical source for the lint setup used in personal development, slide decks, and thesis writing. Dotfiles and individual repositories do not keep their own copies of the shared parts; they pin this repository and reference or copy from it.
