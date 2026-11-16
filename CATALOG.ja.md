@@ -10,6 +10,12 @@
 | textlint base | `textlint/base.json` | スライドと卒論の日本語の文章 |
 | markdownlint base | `markdownlint/base.json` | Markdown の構造 |
 
+## リポごとの上乗せ
+
+| リポジトリ | パス | 備考 |
+| --- | --- | --- |
+| presentations | `repos/presentations/` | 最初の消費側。textlint から始める。中身は取り込み開始時に足す |
+
 ## カスタムルール
 
 まだない。ルールは失敗が起きるたびに 1 件ずつ足す。手順は `AGENTS.md` にある。

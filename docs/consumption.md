@@ -10,9 +10,11 @@ The intake mechanism (riding on the existing skill lock, or a small dedicated lo
 
 ## Personal repositories
 
-A personal repository places a thin configuration from `templates/` at its root and references the deployed base under `~/.config/lint-configs/`.
+Personal repositories do not keep their own lint rules. Their rules and configuration deltas live in this repository under `repos/<repository-name>/`, next to the common configuration.
 
-Where reproducibility matters more than staying current, copy the base configuration into the repository instead of referencing it, and update the copy deliberately.
+A personal repository places a thin configuration from `templates/` at its root and references the deployed base under `~/.config/lint-configs/`: the common configuration plus its own overlay.
+
+Where reproducibility matters more than staying current, copy the configuration into the repository instead of referencing it, and update the copy deliberately.
 
 Version bumps travel as update pull requests, the same shape as the dotfiles skill updates. Until that automation exists, bumps are manual.
 

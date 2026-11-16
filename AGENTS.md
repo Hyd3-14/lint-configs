@@ -17,6 +17,9 @@ Working rules for this repository. They apply to every agent working here.
 ## Conventions
 
 - One rule per file under `ast-grep/rules/`, named after what it forbids or requires.
-- Base configurations stay minimal and general. A rule that only makes sense inside one codebase belongs to that repository, not here.
+- Base configurations stay minimal and general.
+- Personal rules are centralized here, including rules that only make sense for one repository. Those go under `repos/<repository-name>/`, not into the common configuration and not into the repository itself. When such a rule turns out to be right for every repository, promote it to the common configuration.
+- Team repositories are the exception: their rules stay inside the team repository.
+- Adding a rule is one piece of work together with bumping the pin in each consuming repository that should receive it. A rule that no consumer has picked up is not finished.
 - Origin notes may name the concrete failure while this repository is private. If a rule is ever extracted to a public place, abstract the note first: drop proper nouns and numbers, keep the failure pattern.
 - Commit messages: `<area>: <summary>` (for example `ast-grep: forbid direct hover definitions outside the shared stylesheet`).

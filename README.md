@@ -14,6 +14,7 @@ This repository is the canonical source for the lint setup used in personal deve
 | `textlint/` | Base configuration for textlint (Japanese prose) |
 | `ast-grep/` | Structural pattern rules (`rules/`) and their tests (`rule-tests/`) |
 | `markdownlint/` | Base configuration for markdownlint |
+| `repos/` | Per-repository overlays for personal repositories: their own rules and configuration deltas, kept here instead of in each repository |
 | `templates/` | Thin per-repository config files that reference the shared base |
 | `docs/` | How repositories consume this repository |
 
