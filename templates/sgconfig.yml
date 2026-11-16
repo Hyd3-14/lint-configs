@@ -1,0 +1,2 @@
+ruleDirs:
+  - ~/.config/lint-configs/ast-grep/rules
