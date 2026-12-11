@@ -7,6 +7,7 @@
 | 名前 | パス | 対象 |
 | --- | --- | --- |
 | oxlint base | `oxlint/base.json` | 普段の開発の JavaScript と TypeScript |
+| oxlint react | `oxlint/react.json` | React リポ用。`src/shared/effects/` の外での `useEffect` / `useLayoutEffect` / `useInsertionEffect` の直接 import を禁止する。サンプルは `oxlint/samples/react-useeffect/` |
 | textlint base | `textlint/base.json` | スライドと卒論の日本語の文章 |
 | markdownlint base | `markdownlint/base.json` | Markdown の構造 |
 
@@ -18,4 +19,6 @@
 
 ## カスタムルール
 
-まだない。ルールは失敗が起きるたびに 1 件ずつ足す。手順は `AGENTS.md` にある。
+| 名前 | パス | 対象 |
+| --- | --- | --- |
+| no-direct-useeffect | `ast-grep/rules/no-direct-useeffect.yaml` | `oxlint/react.json` の import 禁止を迂回する `React.useEffect` / `React.useLayoutEffect` / `React.useInsertionEffect` の呼び出しを検出する。テストは `ast-grep/rule-tests/no-direct-useeffect.yaml` |

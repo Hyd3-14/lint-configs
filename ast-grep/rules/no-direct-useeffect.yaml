@@ -1,0 +1,19 @@
+id: no-direct-useeffect
+language: tsx
+severity: error
+message: >-
+  useEffect は src/shared/effects/ の中以外では使わない。
+  購読は useEventListener、タイマーは useInterval / useTimeout、
+  DOM監視は useMutationObserver、localStorage同期は useWriteLocalStorage、
+  外部接続は useExternalConnection を使う。
+  データ取得は loader か TanStack Query、派生した値はレンダー中の計算で書く。
+note: >-
+  由来: 2026-12-11、microCMS の useEffect 禁止の記事を受けて個人リポ共通の原則にした。
+  import 禁止 (no-restricted-imports) を React.useEffect の形で迂回する穴を塞ぐ。
+rule:
+  any:
+    - pattern: React.useEffect($$$ARGS)
+    - pattern: React.useLayoutEffect($$$ARGS)
+    - pattern: React.useInsertionEffect($$$ARGS)
+ignores:
+  - src/shared/effects/**
