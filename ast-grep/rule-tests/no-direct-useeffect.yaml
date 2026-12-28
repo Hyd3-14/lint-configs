@@ -1,0 +1,13 @@
+id: no-direct-useeffect
+valid:
+  - |
+    import { useState } from "react";
+    export const C = () => { const [n] = useState(0); return <p>{n}</p>; };
+  - |
+    import { useEventListener } from "@/shared/effects/useEventListener";
+    export const C = () => { useEventListener("resize", () => {}); return null; };
+invalid:
+  - |
+    export const C = () => { React.useEffect(() => {}, []); return null; };
+  - |
+    export const C = () => { React.useLayoutEffect(() => {}, []); return null; };
