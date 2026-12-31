@@ -9,6 +9,7 @@
 | oxlint base | `oxlint/base.json` | 普段の開発の JavaScript と TypeScript |
 | textlint base | `textlint/base.json` | スライドと卒論の日本語の文章 |
 | markdownlint base | `markdownlint/base.json` | Markdown の構造 |
+| stylelint base | `stylelint/base.json` | Web アプリ共通の CSS トークン強制・詳細度上限・`!important` 禁止 |
 
 ## リポごとの上乗せ
 

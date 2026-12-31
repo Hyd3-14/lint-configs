@@ -9,3 +9,4 @@ The templates assume dotfiles has deployed this repository to `~/.config/lint-co
 | `.oxlintrc.json` | repository root | `oxlint/base.json` |
 | `.textlintrc.json` | repository root | `textlint/base.json` |
 | `sgconfig.yml` | repository root | `ast-grep/rules/` |
+| `stylelint.config.mjs` | repository root or `web/` | `stylelint/base.json` |

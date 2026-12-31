@@ -1,0 +1,5 @@
+/* Fails: color-no-hex, color-named, declaration-no-important */
+.panel {
+  background: #ffffff;
+  color: red !important;
+}
